@@ -4,14 +4,20 @@
 
 
 import { RouterLink, RouterView } from 'vue-router';
-import HelloWorld from './components/HelloWorld.vue';
+import ProductsView from './views/ProductsView.vue';
 import HeaderComponent from './components/HeaderComponent.vue';
+import FooterComponent from './components/FooterComponent.vue';
 </script>
 
 <template>
   <HeaderComponent />
-  <RouterView />
-  <RouterLink />
+    <main>
+    <RouterView />
+    <RouterLink />
+    </main>
+    
+
+  <FooterComponent />
 </template>
 
 
@@ -29,5 +35,9 @@ import HeaderComponent from './components/HeaderComponent.vue';
 :where(a){
   text-decoration: none;
 }
+
+
+
+
 
 </style>
